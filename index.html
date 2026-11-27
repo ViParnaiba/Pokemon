@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#a91620">
+  <title>PokéDex Battle</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <div class="pokedex">
+      <div class="boot-screen" id="bootScreen">
+        <div class="boot-logo">P</div>
+        <h1>POKÉDEX</h1>
+        <p>SISTEMA DE IDENTIFICAÇÃO POKÉMON</p>
+        <button id="powerButton" type="button">LIGAR POKÉDEX</button>
+        <small>POKÉMON RESEARCH SYSTEM</small>
+      </div>
+      <header class="pokedex-header">
+        <div class="top-lights">
+          <span class="main-light"></span>
+          <span class="small-light blue"></span>
+          <span class="small-light yellow"></span>
+          <span class="small-light green"></span>
+        </div>
+        <div class="speaker">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="brand">
+          <span>POKÉDEX</span>
+          <small>BATTLE SYSTEM</small>
+        </div>
+      </header>
+      <section class="pokedex-body">
+        <div class="screen-frame">
+          <div class="screen-top">
+            <span>POKÉMON DATABASE</span>
+            <span class="screen-indicator">● ONLINE</span>
+          </div>
+          <div class="pokemon-screen" id="pokemonList">
+            <div class="welcome-screen">
+              <div class="welcome-icon">P</div>
+              <h2>POKÉDEX BATTLE</h2>
+              <p>AGUARDANDO IDENTIFICAÇÃO...</p>
+              <div class="loading-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </div>
+          <div class="screen-bottom">
+            <span>SCAN MODE</span>
+            <span>NO. 001 - 1025</span>
+          </div>
+        </div>
+        <div class="search-panel">
+          <label for="pokemonSearch">IDENTIFICAR POKÉMON</label>
+          <div class="search-area">
+            <input type="text" id="pokemonSearch" placeholder="Nome do Pokémon...">
+            <button id="searchButton" type="button" aria-label="Buscar Pokémon">⌕</button>
+          </div>
+          <button id="voiceButton" class="voice-button" type="button">
+            <span>🎙️</span> BUSCA POR VOZ
+          </button>
+          <p id="voiceStatus">SISTEMA DE VOZ PRONTO...</p>
+        </div>
+        <div class="camera-panel">
+          <div class="camera-toolbar">
+            <div class="camera-title">
+              <span>◉</span>
+              SCANNER DE CARTAS
+            </div>
+            <button id="openCameraButton" class="camera-button" type="button" aria-label="Abrir câmera" title="Abrir scanner">
+              📷
+            </button>
+          </div>
+          <div class="camera-area" id="cameraArea" hidden>
+            <video id="cameraVideo" autoplay playsinline></video>
+            <canvas id="cameraCanvas" hidden></canvas>
+            <div class="camera-frame"></div>
+            <div class="camera-actions">
+              <button id="captureButton" type="button">ESCANEAR CARTA</button>
+              <button id="closeCameraButton" type="button">FECHAR CÂMERA</button>
+            </div>
+          </div>
+          <p id="cameraStatus">SCANNER AGUARDANDO...</p>
+        </div>
+        <div class="controls">
+          <div class="control-pad">
+            <span class="pad-up"></span>
+            <span class="pad-down"></span>
+            <span class="pad-left"></span>
+            <span class="pad-right"></span>
+            <span class="pad-center"></span>
+          </div>
+          <div class="action-buttons">
+            <div class="action-button button-a">A</div>
+            <div class="action-button button-b">B</div>
+          </div>
+        </div>
+        <footer class="pokedex-footer">
+          <span>POKÉDEX BATTLE</span>
+          <span>REGIÃO DE KANTO</span>
+        </footer>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
